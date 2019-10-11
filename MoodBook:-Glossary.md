@@ -29,7 +29,8 @@ This is a  map with a specific user's friends' recent moods and the locations th
 ##### Friend mood History 
 This is the friend equivalent of Mood History.
 
-<h2><a name="g">H</a></h2>
+<h2><a name="g">G</a></h2>
+
 
 <h2><a name="h">H</a></h2>
 
@@ -43,6 +44,7 @@ This is the mood event that describes a feeling of pleasure or contentment.
 <h2><a name="k">K</a></h2>
 
 <h2><a name="l">L</a></h2>
+
 
 <h2><a name="m">M</a></h2>
 
