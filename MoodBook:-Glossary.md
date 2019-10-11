@@ -22,6 +22,8 @@ This is the mood event that describes experiencing worry, unease, or nervousness
 This is the mood event that describes the feeling of enthusiasm and eagerness.
 
 <h2><a name="f">F</a></h2>
+##### Following 
+This is the means being friends with someone
 
 ##### Friend Map 
 This is a  map with a specific user's friends' recent moods and the locations they were at when they had the mood.
